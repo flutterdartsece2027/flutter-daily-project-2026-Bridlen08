@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "728031006203",
+    "project_id": "tour-41e66",
+    "storage_bucket": "tour-41e66.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728031006203:android:4b1e35f34a248455420f5e",
+        "android_client_info": {
+          "package_name": "com.android.tour"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEzeSQ2CKMKy7eUBC7E1J780zoid315vE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
